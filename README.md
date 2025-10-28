@@ -1,100 +1,53 @@
-# \# 🎓 FaceID Davomat Tizimi
+# 🎓 FaceID Davomat Tizimi
 
-# 
+## 📋 Talablar
 
-# \## 📋 Talablar
+- Python 3.8+
+- Webcam
 
-# 
+## 🚀 O'rnatish
 
-# \- Python 3.8+
+```bash
+pip install opencv-contrib-python pillow
+```
 
-# \- Webcam
+## ▶️ Ishga Tushirish
 
-# 
+```bash
+python face_attendance.py
+```
 
-# \## 🚀 O'rnatish
+## 📖 Foydalanish
 
-# 
+### 1. Talaba Qo'shish
+- Ism, Familiya, Guruh kiriting
+- Talaba rasmini tanlang (JPG/PNG)
+- "Talabani Saqlash" tugmasini bosing
 
-# ```bash
+### 2. Modelni O'rgatish
+- "🔄 Modelni Yangilash" tugmasini bosing
+- Bu faqat yangi talaba qo'shganda kerak
 
-# pip install opencv-contrib-python pillow
+### 3. Davomat Olish
+- "📹 Davomatni Boshlash" tugmasini bosing
+- Talabalar kameraga qarasa, avtomatik davomat qilinadi
+- Har bir talaba kuniga 1 marta belgilanadi
 
-# ```
+## 📊 Ma'lumotlar
 
-# 
+- **davomat.db** - SQLite ma'lumotlar bazasi
+- **talabalar_rasmlari/** - talabalar rasmlari
+- **talabalar_model.yml** - yuz tanish modeli
 
-# \## ▶️ Ishga Tushirish
+## 🎯 Xususiyatlar
 
-# 
+✅ Yuz tanish orqali avtomatik davomat  
+✅ Takroriy davomatni bloklash  
+✅ Real-vaqt xabarnomalar  
+✅ CSV ga export qilish  
+✅ Talabalarni boshqarish  
 
-# ```bash
 
-# python app.py
+## 📝 Muallif
 
-# ```
-
-# 
-
-# \## 📖 Foydalanish
-
-# 
-
-# \### 1. Talaba Qo'shish
-
-# \- Ism, Familiya, Guruh kiriting
-
-# \- Talaba rasmini tanlang (JPG/PNG)
-
-# \- "Talabani Saqlash" tugmasini bosing
-
-# 
-
-# \### 2. Modelni O'rgatish
-
-# \- "🔄 Modelni Yangilash" tugmasini bosing
-
-# \- Bu faqat yangi talaba qo'shganda kerak
-
-# 
-
-# \### 3. Davomat Olish
-
-# \- "📹 Davomatni Boshlash" tugmasini bosing
-
-# \- Talabalar kameraga qarasa, avtomatik davomat qilinadi
-
-# \- Har bir talaba kuniga 1 marta belgilanadi
-
-# 
-
-# \## 📊 Ma'lumotlar
-
-# 
-
-# \- \*\*davomat.db\*\* - SQLite ma'lumotlar bazasi
-
-# \- \*\*talabalar\_rasmlari/\*\* - talabalar rasmlari
-
-# \- \*\*talabalar\_model.yml\*\* - yuz tanish modeli
-
-# 
-
-# \## 🎯 Xususiyatlar
-
-# 
-
-# ✅ Yuz tanish orqali avtomatik davomat  
-
-# ✅ Takroriy davomatni bloklash  
-
-# ✅ Real-vaqt xabarnomalar  
-
-# ✅ CSV ga export qilish  
-
-# ✅ Talabalarni boshqarish  
-
-# 
-
-# 
-
+Face Attendance System - 2025
