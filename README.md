@@ -47,7 +47,3 @@ python face_attendance.py
 ✅ CSV ga export qilish  
 ✅ Talabalarni boshqarish  
 
-
-## 📝 Muallif
-
-Face Attendance System - 2025
